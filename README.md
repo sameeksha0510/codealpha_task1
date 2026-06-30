@@ -2,7 +2,7 @@
 
 A simple and interactive Language Translation Tool built using **Python**, **Streamlit**, and **deep-translator**. This application allows users to translate text between multiple languages using Google Translate.
 
-## 📌 Features
+## Features
 
 - Enter text to translate
 - Select source language
@@ -12,13 +12,13 @@ A simple and interactive Language Translation Tool built using **Python**, **Str
 - User-friendly interface
 - Error handling for invalid input or connection issues
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Streamlit
 - deep-translator (Google Translate)
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Language_Translation_Tool/
@@ -27,7 +27,7 @@ Language_Translation_Tool/
 │── README.md
 ```
 
-## 🚀 Installation
+##  Installation
 
 1. Clone the repository:
 
@@ -83,7 +83,7 @@ python -m streamlit run app.py
 
 ![alt text](image-1.png)
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 
 - Copy translated text
 - Text-to-Speech
@@ -91,7 +91,7 @@ python -m streamlit run app.py
 - Translation History
 - More language support
 
-## 👩‍💻 Developed By
+##  Developed By
 
 **Sameeksha B**
 
